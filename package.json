@@ -80,7 +80,7 @@
     "jsdom": "^30.1.3",
     "lefthook": "^2.2.2",
     "postcss": "^8.5.32",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.3.5",
     "vitest": "^5.0.5"
